@@ -1,0 +1,6 @@
+# Add your project's Python dependencies here.
+# Generate automatically after installing packages with:
+#   pip freeze > requirements.txt
+
+# Example:
+# flask==2.2.5

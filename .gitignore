@@ -1,0 +1,39 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+env/
+venv/
+
+# VS Code
+.vscode/
+
+# JetBrains
+.idea/
+
+# OS files
+Thumbs.db
+.DS_Store
+
+# Environment variables
+.env
+
+# Python local settings
+.python-version
+
+# Logs
+*.log
+
+# Database
+*.sqlite3
